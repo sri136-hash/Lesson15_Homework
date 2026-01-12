@@ -1,0 +1,5 @@
+def circumference(number):
+    return 2*(3.14*r)
+r=int(input("Enter the radius of the circle:"))
+
+print("The radius of the circle is",circumference(r))
